@@ -1,0 +1,17 @@
+{
+  "revision": "synthetic-registry-v1",
+  "cases": {
+    "TEST-01": {
+      "required": [
+        "NAME",
+        "PROOF"
+      ]
+    },
+    "TEST-02": {
+      "required": [
+        "NAME",
+        "PROOF"
+      ]
+    }
+  }
+}

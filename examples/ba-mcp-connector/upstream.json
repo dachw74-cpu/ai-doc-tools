@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "fa4c1082f4d326608f81089968f2d194ba46578b8bae309abb1435da3d1bd791",
+  "fixtures": {
+    "TEST-01/NAME.txt": "b27e4b2982d7c1451d57b6b39d569890e98a09d121fef46053d3b2741105d2e2",
+    "TEST-02/NAME.txt": "b27e4b2982d7c1451d57b6b39d569890e98a09d121fef46053d3b2741105d2e2",
+    "TEST-02/PROOF.txt": "cc9c43951c8b402e2edc8332a1a107f37f945aa6ec8baf6c77df35c5ada6990c",
+    "registry.json": "ed2965a6483f857ea59b4a36e8dd4742b906ba9d86143718ee4009f8f5362143"
+  },
+  "version": "0.1.0-candidate.1"
+}

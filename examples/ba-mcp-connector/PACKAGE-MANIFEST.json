@@ -1,0 +1,15 @@
+{
+  "README.md": "c38aa0e635d65454cd60d97d1a0db18ec5d782578f0ceadb06ab8696f766586e",
+  "fixtures/TEST-01/NAME.txt": "b27e4b2982d7c1451d57b6b39d569890e98a09d121fef46053d3b2741105d2e2",
+  "fixtures/TEST-02/NAME.txt": "b27e4b2982d7c1451d57b6b39d569890e98a09d121fef46053d3b2741105d2e2",
+  "fixtures/TEST-02/PROOF.txt": "cc9c43951c8b402e2edc8332a1a107f37f945aa6ec8baf6c77df35c5ada6990c",
+  "fixtures/registry.json": "ed2965a6483f857ea59b4a36e8dd4742b906ba9d86143718ee4009f8f5362143",
+  "package-lock.json": "f4be8d1c892404de19ab0c9c1b028494bcbcfb142effc70267a6a341acf6a5c8",
+  "package.json": "3d936d9139d32c7381dafb4de73d8774567c6684d065651e6b0383e282409b5a",
+  "package_source.py": "08e385e6b484de2588d9a68cbafdc6b172f03f57bc5a9f0587c5ef6dcbf2ae6f",
+  "prepare_upstream.py": "13ef7c6567e2e6c381b2b0e19aa29198ff7d8bb53a784dc82d00d26c093fefaf",
+  "server.mjs": "8e71f68e00902c9af80418af4591800116aacb730c9b6712101a99fed05be83e",
+  "synthetic.mjs": "d2bd1e4d7ec608a7681350967a2ac0172f079d6ed1bc32497174dace6ed888ae",
+  "test_mcp.mjs": "5bd13bbf41c9a9350677a86d8e461312d8db542d4c37dd31bfc02167ae0929c4",
+  "upstream.json": "ada729b9ceb98f2c3d56ef330254aa60c0cafce5da11747daffd177996e90041"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ba-mcp-connector-20261215",
+  "version": "0.2.0-candidate.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "test": "node --test test_mcp.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2"
+  }
+}
