@@ -1,0 +1,20 @@
+digraph roles {
+graph [bgcolor="#F8FAFC", pad=.35, nodesep=.18, ranksep=.38, dpi=145]
+node [fontname="DejaVu Sans", fontsize=11, shape=box, style="rounded,filled", margin="0.16,0.12", color="#ACC3DC", fillcolor="#E9F2FF", fontcolor="#123356"]
+edge [color="#607E98", arrowsize=.65]
+h [label="Сотрудник   ·   задача и критерии", fillcolor="#14375B", fontcolor=white]
+p [label="План   ·   роль и область доступа"]
+a [label="Аналитик\nдокументов"]
+b [label="Ревизор\nпроекта"]
+c [label="Ревизор\nписем"]
+d [label="Тренер"]
+e [label="Секретарь\nвстреч"]
+g [label="Проверка полномочий для каждой операции", fillcolor="#FFF1CD", color="#D8AD57"]
+r [label="Чтение источников\nи утверждённых версий"]
+w [label="Рабочая область\nОтдельный черновик"]
+v [label="Независимая сверка с источником"]
+f [label="Решение владельца по версии",fillcolor="#11665F",fontcolor=white]
+h -> p
+p -> {a b c d e} -> g
+g -> {r w} -> v -> f
+}
