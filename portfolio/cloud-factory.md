@@ -1,6 +1,6 @@
 # Облачная ИИ-фабрика • От задания до приёмки
 
-[Концепция](factory-concept.md) · [Исследование](factory-research.md) · [Резюме](../RESUME.md) · [Art Work Center](art-work-center.md) · [BA Lab](ba-lab.md)
+[Концепция](factory-concept.md) · [Исследование](factory-research.md) · [Резюме](../RESUME.md) · [Art Work Center](art-work-center.md) · [BA Lab](ba-lab.md) · [VPS, локальные модели и провайдеры](deployment-options.md)
 
 ## Зачем нужна фабрика
 
