@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="268" viewBox="0 0 1080 268" font-family="DejaVu Sans, sans-serif">
+<title>От вопроса сотрудника до решения по заказу</title>
+<rect width="1080" height="268" rx="22" fill="#102d40"/>
+<path d="M58 67H1017" stroke="#548292" stroke-width="2"/>
+<g fill="#85e2ca" stroke="#102d40" stroke-width="8">
+<circle cx="58" cy="67" r="13"/><circle cx="317" cy="67" r="13"/><circle cx="576" cy="67" r="13"/><circle cx="835" cy="67" r="13"/>
+</g>
+<g fill="#a2e8d9" font-size="17" letter-spacing="2"><text x="44" y="37">01  ЗАПРОС</text><text x="303" y="37">02  СВЕРКА</text><text x="562" y="37">03  ОТВЕТ</text><text x="821" y="37">04  РЕШЕНИЕ</text></g>
+<g fill="#fff" font-size="26" font-weight="bold"><text x="44" y="115">Заказ</text><text x="303" y="115">Остаток</text><text x="562" y="115">Доступно</text><text x="821" y="115">Менеджер</text></g>
+<g fill="#deedf3" font-size="20"><text x="44" y="154">Клиенту нужно<tspan x="44" dy="29">90 штук</tspan></text><text x="303" y="154">120 на складе<tspan x="303" dy="29">30 в резерве</tspan><tspan x="303" dy="29">10 на проверке</tspan></text><text x="562" y="154">80 штук сейчас<tspan x="562" dy="29">10 не хватает</tspan></text><text x="821" y="154">Согласует срок<tspan x="821" dy="29">или поставку</tspan><tspan x="821" dy="29">по частям</tspan></text></g>
+</svg>
