@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-labelledby="title description">
+<title id="title">Как ИИ-фабрика взаимодействует с системами предприятия</title><desc id="description">Каналы обращения поступают в ядро фабрики, которое взаимодействует с корпоративными системами через управляемые коннекторы. Человек подтверждает действия.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#607f8e"/></marker></defs>
+<rect width="1200" height="580" rx="22" fill="#f3f6f7"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="38" y="56" fill="#17394a" font-size="33" font-weight="700">Корпоративные системы остаются на своих местах</text>
+<text x="38" y="85" fill="#506875" font-size="16">Фабрика объединяет процессы и помогает сотрудникам работать с данными, а не заменяет учётные системы.</text>
+<rect x="35" y="119" width="302" height="257" rx="17" fill="#fff" stroke="#ccdae0"/>
+<rect x="449" y="119" width="302" height="257" rx="17" fill="#17394a"/>
+<rect x="863" y="119" width="302" height="257" rx="17" fill="#fff" stroke="#ccdae0"/>
+<text x="56" y="152" fill="#21766a" font-size="14" font-weight="700" letter-spacing="1">01 · КАНАЛЫ</text>
+<text x="56" y="189" fill="#17394a" font-size="24" font-weight="700">Запрос сотрудника</text>
+<g fill="#49616b" font-size="18"><text x="56" y="226">Рабочий кабинет / PWA</text><text x="56" y="260">Почта и веб-формы</text><text x="56" y="294">Telegram и чаты</text><text x="56" y="328">Встречи и телефония</text></g>
+<text x="470" y="152" fill="#8bd3c7" font-size="14" font-weight="700" letter-spacing="1">02 · ФАБРИКА</text>
+<text x="470" y="189" fill="#fff" font-size="24" font-weight="700">Единый процесс</text>
+<g fill="#e0ecef" font-size="18"><text x="470" y="226">Сбор и уточнение задачи</text><text x="470" y="260">Права, версия, источники</text><text x="470" y="294">Правила и ИИ-помощники</text><text x="470" y="328">Проверка результата</text></g>
+<text x="884" y="152" fill="#425da3" font-size="14" font-weight="700" letter-spacing="1">03 · ИСТОЧНИКИ</text>
+<text x="884" y="189" fill="#17394a" font-size="24" font-weight="700">Системы бизнеса</text>
+<g fill="#49616b" font-size="17"><text x="884" y="226">ERP, CRM, СЭД</text><text x="884" y="260">WMS, TMS, MES, ТОиР</text><text x="884" y="294">HRM, финансы, ITSM</text><text x="884" y="328">BI, BPM, базы знаний</text></g>
+<g fill="none" stroke="#607f8e" stroke-width="2.5" marker-end="url(#arrow)"><path d="M337 246H445"/><path d="M751 230H859"/><path d="M863 269H755"/><path d="M600 376V405"/></g>
+<text x="393" y="234" text-anchor="middle" fill="#506875" font-size="12" font-weight="700">ЗАПРОС</text>
+<text x="807" y="216" text-anchor="middle" fill="#506875" font-size="13" font-weight="700">MCP / API</text>
+<text x="807" y="289" text-anchor="middle" fill="#506875" font-size="12">ДАННЫЕ</text>
+<rect x="35" y="410" width="1130" height="139" rx="17" fill="#e1f3ef" stroke="#a9d8cf"/>
+<text x="56" y="444" fill="#207568" font-size="15" font-weight="700" letter-spacing="1">04 · РЕЗУЛЬТАТ</text>
+<text x="56" y="479" fill="#17394a" font-size="25" font-weight="700">Решение с источниками и понятным следующим шагом</text>
+<text x="56" y="511" fill="#38505c" font-size="17">Уполномоченный сотрудник подтверждает изменение; фабрика выполняет только разрешённую операцию.</text>
+<text x="56" y="533" fill="#38505c" font-size="14">Проектируемая архитектура; фактические коннекторы и права проверяются для каждого предприятия.</text>
+</g></svg>
