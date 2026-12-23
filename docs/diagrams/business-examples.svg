@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="tit desc">
+<title id="tit">ИИ-фабрика: примеры применения платформы</title><desc id="desc">Два направления применения общей фабрики: ИТ-консалтинг и управление складом. Динамическое интервью связывает работу сотрудников с требованиями.</desc>
+<rect width="1200" height="510" rx="24" fill="#f3f6f7"/>
+<rect x="28" y="24" width="1144" height="126" rx="18" fill="#17394a"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="54" y="61" fill="#8bd3c7" font-size="17" font-weight="700" letter-spacing="2">УНИВЕРСАЛЬНАЯ ПЛАТФОРМА</text>
+<text x="54" y="104" fill="#ffffff" font-size="36" font-weight="700">Одна ИИ-фабрика · разные задачи бизнеса</text>
+<text x="54" y="130" fill="#d0e3e8" font-size="16">Ролевые рабочие места • корпоративные данные • проверяемый результат</text>
+<g fill="none" stroke="#718a96" stroke-width="2.5"><path d="M600 150v22 H300v24"/><path d="M600 172 H900v24"/></g>
+<rect x="28" y="195" width="558" height="226" rx="18" fill="#fff" stroke="#cddbe0"/>
+<rect x="614" y="195" width="558" height="226" rx="18" fill="#fff" stroke="#cddbe0"/>
+<rect x="50" y="216" width="88" height="27" rx="13" fill="#e1f3ef"/><text x="94" y="235" text-anchor="middle" fill="#207568" font-size="13" font-weight="700">ПРИМЕР 1</text>
+<rect x="636" y="216" width="88" height="27" rx="13" fill="#e9eefb"/><text x="680" y="235" text-anchor="middle" fill="#425da3" font-size="13" font-weight="700">ПРИМЕР 2</text>
+<text x="50" y="280" fill="#17394a" font-size="29" font-weight="700">IT-консалтинг / BA Lab</text>
+<text x="636" y="280" fill="#17394a" font-size="29" font-weight="700">Управление складом</text>
+<text x="50" y="320" fill="#49616b" font-size="18">Встреча → протокол → требования</text>
+<text x="50" y="349" fill="#49616b" font-size="18">→ задания → независимая проверка</text>
+<text x="636" y="320" fill="#49616b" font-size="18">Заказ → сверка остатков → пересчёт</text>
+<text x="636" y="349" fill="#49616b" font-size="18">→ решение уполномоченного сотрудника</text>
+<line x1="50" y1="369" x2="564" y2="369" stroke="#e0e8ea"/><line x1="636" y1="369" x2="1150" y2="369" stroke="#e0e8ea"/>
+<text x="50" y="397" fill="#207568" font-size="16" font-weight="700">Результат: проверяемая постановка задачи</text>
+<text x="636" y="397" fill="#425da3" font-size="16" font-weight="700">Результат: обоснованное решение по заказу</text>
+<rect x="28" y="441" width="1144" height="47" rx="12" fill="#eaf0f2"/>
+<text x="54" y="470" fill="#38505c" font-size="16" font-weight="700">Общий вход: динамический разбор рабочего процесса · учебные прототипы, не промышленное внедрение</text>
+</g></svg>
