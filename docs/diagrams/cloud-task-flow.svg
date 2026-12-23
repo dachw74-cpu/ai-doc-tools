@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="tit desc">
+<title id="tit">Облачная фабрика: от задания до приёмки</title><desc id="desc">Человек задаёт цель, очередь распределяет разрешённые задания, исполнитель готовит результат, независимая проверка и ответственное лицо принимают конкретную версию.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#607f8e"/></marker></defs>
+<rect width="1200" height="420" rx="22" fill="#f3f6f7"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="38" y="52" font-size="32" fill="#17394a" font-weight="700">Облачная фабрика · от задачи до решения</text>
+<text x="38" y="81" font-size="16" fill="#506875">Самостоятельные задания распределяются между разрешёнными исполнителями; результат принимается по критериям.</text>
+<g fill="#fff" stroke="#cddbe0"><rect x="28" y="120" width="208" height="177" rx="16"/><rect x="262" y="120" width="208" height="177" rx="16"/><rect x="496" y="120" width="208" height="177" rx="16"/><rect x="730" y="120" width="208" height="177" rx="16"/></g>
+<rect x="964" y="120" width="208" height="177" rx="16" fill="#17394a"/>
+<g fill="none" stroke="#607f8e" stroke-width="2.4" marker-end="url(#a)"><path d="M236 207h22"/><path d="M470 207h22"/><path d="M704 207h22"/><path d="M938 207h22"/></g>
+<g font-size="14" font-weight="700" fill="#207568"><text x="44" y="151">01 · ПОСТАНОВКА</text><text x="278" y="151">02 · ОЧЕРЕДЬ</text><text x="512" y="151">03 · ИСПОЛНЕНИЕ</text><text x="746" y="151">04 · ПРОВЕРКА</text></g>
+<g font-size="18" font-weight="700" fill="#17394a"><text x="44" y="185">Цель и критерии</text><text x="278" y="185">Распределение</text><text x="512" y="185">Исполнитель</text><text x="746" y="185">Ревью</text></g>
+<g font-size="16" fill="#49616b"><text x="44" y="220">Исходные данные</text><text x="44" y="244">Формат результата</text><text x="278" y="220">Права и приоритет</text><text x="278" y="244">Доступные ресурсы</text><text x="512" y="220">Модель / инструмент</text><text x="512" y="244">Версия результата</text><text x="746" y="220">Независимая оценка</text><text x="746" y="244">По критериям</text></g>
+<text x="980" y="151" font-size="14" font-weight="700" fill="#8bd3c7">05 · ПРИЁМКА</text><text x="980" y="185" fill="#fff" font-size="18" font-weight="700">Решение</text><text x="980" y="220" font-size="16" fill="#e1edef">Ответственный</text><text x="980" y="244" font-size="16" fill="#e1edef">Принимает версию</text>
+<path d="M834 297v29H600v-25" stroke="#607f8e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="716" y="347" text-anchor="middle" fill="#506875" font-size="14">При замечаниях — доработка</text>
+<rect x="28" y="366" width="1144" height="36" rx="11" fill="#e1f3ef"/><text x="48" y="389" font-size="15" font-weight="700" fill="#207568">Источники, версии и решения сохраняются · права на передачу данных и выпуск результата проверяются отдельно</text>
+</g></svg>
